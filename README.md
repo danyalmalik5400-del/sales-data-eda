@@ -76,9 +76,8 @@ The dataset contains restaurant sales records including:
 
 ---
 
-## 📷 Sample Visualizations
+## 📷 Key Visualizations
 
-*(Add screenshots of your charts inside the `images` folder and update the filenames below.)*
 
 ### Monthly Sales
 
