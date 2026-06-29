@@ -90,7 +90,7 @@ The dataset contains restaurant sales records including:
 
 ### Product Sales
 
-![Product Sales](images/product_sales.png)
+![Product Sales](images/sales_by_product.png)
 
 ---
 
