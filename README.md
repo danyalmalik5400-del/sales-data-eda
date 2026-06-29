@@ -86,7 +86,7 @@ The dataset contains restaurant sales records including:
 
 ### City-wise Sales
 
-![City Sales](images/city_sales.png)
+![City Sales](images/sales_by_city.png)
 
 ### Product Sales
 
